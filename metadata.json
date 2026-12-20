@@ -1,0 +1,6 @@
+{
+  "name": "2luv — Digital Love Letter",
+  "description": "An interactive keepsake love letter experience with a wax-sealed envelope, botanical Bloom themes, eight story moments, ambient music box playback, live customization, and printable QR sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
